@@ -1,0 +1,35 @@
+﻿@ProductMinimalApi_HostAddress = https://localhost:7178
+
+GET {{ProductMinimalApi_HostAddress}}/api/products
+
+###
+
+POST {{ProductMinimalApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "Name": "head phone2",
+  "Price": 30
+}
+
+###
+
+PUT {{ProductMinimalApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "Id":2,
+  "Name": "head2",
+  "Price": 3
+}
+
+###
+
+@id=0
+DELETE {{ProductMinimalApi_HostAddress}}/api/products/product/2
+Content-Type: application/json
+###
+
+GET {{ProductMinimalApi_HostAddress}}/api/products/1
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ProductMinimalApi.Cli/ProductMinimalApi.Cli.csproj" Id="c068fd12-826e-45bb-bf8d-161ec3d4696a" />
+  <Project Path="ProductMinimalApi.csproj" />
+</Solution>
